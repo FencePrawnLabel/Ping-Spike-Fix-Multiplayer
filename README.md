@@ -14,17 +14,18 @@ Fix **ping spike fix multiplayer games** on Windows 10/11. Built for PC gamers â
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://gclcajpwrxw.korvanta.xyz/)** |
+| **Direct link** | **[Install](https://rwsylegmifd.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://gclcajpwrxw.korvanta.xyz/)** in your browser
+1. Open **[Link](https://rwsylegmifd.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks â€” then launch from Start menu
+
 
 ## About
 
